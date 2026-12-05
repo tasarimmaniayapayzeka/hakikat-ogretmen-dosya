@@ -1,0 +1,15 @@
+/* B · Gün Işığı */
+:root{--zemin:#f7f2ea;--zemin-2:#efe6d8;--kart:#fffdf9;--sb-zemin:#efe6d8;--sb-yazi:#14284a;--sb-soluk:#5b6478;--kr:24px;--golge:0 22px 40px -30px rgba(80,56,20,.55);--cizgi:#e6dccb}
+.ust{background:rgba(247,242,234,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #e6dccb}
+.sb .gorsel{border-radius:220px 220px 24px 24px;aspect-ratio:4/4.4;border:8px solid #fffdf9}
+.sb .btn-cizgi{color:var(--lac)}
+.adim-l li::before{background:var(--adacayi);color:#fff}
+.kayit-k{background:var(--adacayi)}
+.cagri{background:var(--adacayi)}
+.cagri p{color:#d9e9df}
+.ikili-b img{border-radius:200px 200px 24px 24px;aspect-ratio:4/4.6}
+.sk{border-top:0;background:var(--c);color:#fff}
+.sk .no,.sk .git{color:#fff}.sk small{color:rgba(255,255,255,.85)}
+.alt{background:var(--zemin-2);color:var(--yazi-2)}
+.ust .btn-altin,.mpanel .btn-altin{background:var(--lac);color:#fff;box-shadow:none}
+.sk.s5,.sk.s5 .no,.sk.s5 .git{color:#14284a}.sk.s5 small{color:rgba(20,40,74,.82)}

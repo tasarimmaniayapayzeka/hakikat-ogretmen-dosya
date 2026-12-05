@@ -1,0 +1,7 @@
+/* C · Sınıf Kartları */
+:root{--zemin:#f3f5f9;--zemin-2:#e8ecf3;--kart:#fff;--sb-zemin:#fff;--sb-yazi:#14284a;--sb-soluk:#46536b;--kr:22px;--golge:0 14px 30px -24px rgba(20,40,74,.35)}
+.ust{background:#fff;border-bottom:1px solid var(--cizgi)}
+.sb{border-bottom:1px solid var(--cizgi)}
+.sb .btn-cizgi{color:var(--lac)}
+.sb .gorsel{border-radius:22px}
+.alt{background:#fff;color:var(--yazi-2);border-top:1px solid var(--cizgi)}

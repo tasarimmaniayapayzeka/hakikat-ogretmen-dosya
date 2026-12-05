@@ -1,0 +1,31 @@
+/* D · Kolej: kurumsal, köşeli, düzenli; üst bilgi şeridi + açılır sınıf menüsü */
+:root{--zemin:#fff;--zemin-2:#f3f5f8;--kart:#fff;--sb-zemin:#12284c;--sb-yazi:#fff;--sb-soluk:#c3cde0;--kr:4px;--golge:none;--cizgi:#dde2ea}
+body{font-size:16.5px}
+.btn{border-radius:4px;padding:14px 24px}
+.util{background:#0d1d3a;color:#c3cde0;font-size:.84rem}
+.util .w{display:flex;gap:22px;align-items:center;height:38px}
+.util a{text-decoration:none;color:#c3cde0}
+.util a:hover{color:#fff}
+.util .sp{flex:1}
+.ust{background:#fff;border-bottom:1px solid var(--cizgi);top:0}
+.ust .w{height:84px}
+.ust nav a{font-weight:600}
+.ust nav .ac{position:relative}
+.ust nav .ac > a::after{content:"";display:inline-block;margin-left:7px;border:4px solid transparent;border-top:5px solid currentColor;vertical-align:middle}
+.ust nav .ac .mega{position:absolute;left:-20px;top:100%;padding-top:22px;display:none}
+.ust nav .ac:hover .mega,.ust nav .ac:focus-within .mega{display:block}
+.mega-ic{background:#fff;border:1px solid var(--cizgi);border-top:3px solid var(--altin);box-shadow:0 24px 40px -24px rgba(18,40,76,.45);display:grid;grid-template-columns:repeat(5,150px);gap:0}
+.mega-ic a{display:grid;gap:4px;padding:18px;border-left:1px solid var(--cizgi);text-decoration:none!important}
+.mega-ic a:first-child{border-left:0}
+.mega-ic b{font-family:var(--bas);font-size:1.9rem;color:var(--c);line-height:1}
+.mega-ic span{font-size:.86rem;color:var(--yazi-2);font-weight:500}
+.sb{border-top:3px solid var(--altin)}
+.sb .gorsel{border-radius:4px}
+.kart,.sk,.tablo,.form-k,.pdf,.rh,.yorum-k,.adim-l li,.olgu,.kamp-b{border:1px solid var(--cizgi);box-shadow:none}
+.sk{border-top:4px solid var(--c)}
+.adim-l li::before{border-radius:4px}
+.alt{background:#0f1f3b;color:#c3cde0}
+.alt .logo{color:#fff}
+.alt .yasal{grid-column:1 / -1;display:flex;gap:18px;flex-wrap:wrap;font-size:.84rem}
+@media (max-width:980px){.util .gizle{display:none}}
+@media (max-width:640px){.util{display:none}}

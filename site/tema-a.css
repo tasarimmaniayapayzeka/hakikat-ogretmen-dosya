@@ -1,0 +1,8 @@
+/* A · Lacivert Sahne */
+:root{--zemin:#f5f6f9;--zemin-2:#e9edf4;--kart:#fff;--sb-zemin:#14284a;--sb-yazi:#fff;--sb-soluk:#c9d3e6;--kr:18px}
+.ust{background:var(--lac);color:#fff}
+.ust .logo{color:#fff}
+.sb::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 80% at 88% 20%,rgba(217,180,106,.2),transparent 70%)}
+.sb .w{position:relative}
+.alt{background:#0b1730;color:#c9d3e6}
+.alt .logo{color:#fff}

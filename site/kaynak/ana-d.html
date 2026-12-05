@@ -1,0 +1,199 @@
+<style>
+/* Yön D · Kolej: özel okul sitesi düzeni. Köşeli, çizgili, ölçülü; lacivert panel + gerçek öğretmen fotoğrafı. */
+body{background:#fff}
+.dh{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-height:560px}
+.dh .sol{background:#12284c;color:#fff;padding:76px 56px 132px max(20px,calc((100vw - 1160px) / 2));display:flex;flex-direction:column;justify-content:center}
+.dh .yil{display:flex;align-items:center;gap:12px;color:#e3c98d;font-weight:500;font-size:.95rem;margin:0 0 22px}
+.dh .yil::before{content:"";width:28px;height:2px;background:var(--altin)}
+.dh h1{font-size:clamp(2.3rem,4.2vw,3.55rem);font-weight:800;color:#fff;max-width:16ch}
+.dh .giris{color:#c3cde0;font-size:1.12rem;font-weight:300;max-width:46ch;margin:22px 0 32px}
+.dh .dugmeler{display:flex;gap:12px;flex-wrap:wrap}
+.dh .dugmeler .btn-cizgi{color:#fff}
+.dh .sag{position:relative;background:#0d1d3a;min-height:320px}
+.dh .sag img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.dh .etk-f{position:absolute;right:0;bottom:104px;background:#fff;color:var(--lac);padding:14px 22px;border-left:4px solid var(--altin);font-size:.9rem;line-height:1.35}
+.dh .etk-f b{display:block;font-family:var(--bas);font-size:1.02rem}
+.hizli{position:relative;z-index:2;margin-top:-64px}
+.hizli .ic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border:1px solid var(--cizgi);box-shadow:0 30px 50px -36px rgba(18,40,76,.5)}
+.hizli a{display:grid;gap:6px;align-content:start;padding:26px 26px 24px;text-decoration:none;border-left:1px solid var(--cizgi);transition:background .2s}
+.hizli a:first-child{border-left:0}
+.hizli a:hover{background:#f6f8fb}
+.hizli b{font-family:var(--bas);font-size:1.08rem}
+.hizli span{font-size:.9rem;color:var(--soluk);line-height:1.45}
+.hizli em{font-style:normal;color:#8c6a24;font-weight:600;font-size:.9rem;margin-top:6px}
+.rakam{padding:72px 0 8px}
+.rakam .ic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.rakam .rk{padding:0 28px;border-left:1px solid var(--cizgi)}
+.rakam .rk:first-child{border-left:0;padding-left:0}
+.rakam b{display:block;font-family:var(--bas);font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.05;color:var(--lac);font-weight:800}
+.rakam span{color:var(--soluk);font-size:.92rem}
+.db{padding-block:88px}
+.db-bas{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:36px}
+.db-bas h2,.anlayis h2,.hoca h2,.basvur .ic > div > h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:800}
+.db-bas p{margin:10px 0 0;color:var(--yazi-2)}
+.ok-l{font-weight:600;color:var(--lac);text-decoration:none;border-bottom:2px solid var(--altin);padding-bottom:2px;white-space:nowrap}
+.anlayis{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:start}
+.anlayis .metin-d p{color:var(--yazi-2);margin:18px 0 24px}
+.adim4{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--cizgi);border-left:1px solid var(--cizgi)}
+.adim4 div{padding:26px;border-right:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi)}
+.adim4 small{font-family:var(--bas);font-weight:800;color:#8c6a24;font-size:.95rem}
+.adim4 h3{font-size:1.15rem;margin:8px 0 6px}
+.adim4 p{margin:0;color:var(--yazi-2);font-size:.95rem}
+.bant{background:#f3f5f8}
+.ptablo{border:1px solid var(--cizgi);background:#fff}
+.pt-bas,.pt-satir{display:grid;grid-template-columns:150px minmax(0,1.3fr) minmax(0,1.3fr) 110px;gap:24px;align-items:center;padding:18px 24px}
+.pt-bas{background:#eef1f5;font-weight:600;font-size:.88rem;color:var(--soluk)}
+.pt-satir{border-top:1px solid var(--cizgi);text-decoration:none;position:relative;transition:background .2s}
+.pt-satir::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+.pt-satir:hover{background:#f8f9fb}
+.pt-no{font-family:var(--bas);font-weight:700}
+.pt-no b{font-size:1.8rem;color:var(--c);font-weight:800}
+.pt-gun{color:var(--yazi-2);font-size:.94rem}
+.pt-ok{color:var(--lac);font-weight:600;font-size:.92rem;text-align:right}
+.pt-not{margin:14px 0 0;color:var(--soluk);font-size:.88rem}
+.hoca .ic{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border:1px solid var(--cizgi)}
+.hoca .foto{position:relative;min-height:460px;background:#0d1d3a}
+.hoca .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hoca .yazi{padding:56px}
+.hoca blockquote{margin:0 0 22px;font-family:var(--bas);font-weight:800;font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1.1;color:var(--lac)}
+.hoca blockquote::before{content:"";display:block;width:48px;height:3px;background:var(--altin);margin-bottom:24px}
+.hoca .yazi p{color:var(--yazi-2)}
+.hoca dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:28px 0 30px;border-top:1px solid var(--cizgi)}
+.hoca dl div{padding:18px 18px 0 0}
+.hoca dt{font-family:var(--bas);font-weight:800;font-size:1.5rem;color:var(--lac)}
+.hoca dd{margin:0;font-size:.88rem;color:var(--soluk)}
+.takvim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.takvim a{display:grid;gap:8px;align-content:start;padding:26px;border:1px solid var(--cizgi);border-top:3px solid var(--altin);text-decoration:none;background:#fff;transition:border-color .2s}
+.takvim a:hover{border-color:var(--lac);border-top-color:var(--altin)}
+.takvim .ad{font-family:var(--bas);font-weight:700;font-size:1.15rem}
+.takvim .t{font-family:var(--bas);font-weight:800;font-size:1.4rem;color:var(--lac)}
+.takvim small{color:var(--yazi-2);font-size:.92rem}
+.kalan{display:flex;gap:8px;align-items:baseline;margin-top:8px;color:var(--yazi-2);font-size:.92rem}
+.kalan b{font-family:var(--bas);font-size:1.7rem;color:#8c6a24;line-height:1}
+.sss2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}
+.sss2 h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:800}
+.sss2 p{color:var(--yazi-2);margin:14px 0 22px}
+.basvur{background:#12284c;color:#fff;padding-block:88px}
+.basvur .ic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:64px;align-items:center}
+.basvur h2{color:#fff}
+.basvur .ic > div > p{color:#c3cde0;margin:16px 0 0;max-width:46ch}
+.basvur ol{counter-reset:b;list-style:none;padding:0;margin:30px 0 0;display:grid;gap:18px}
+.basvur li{counter-increment:b;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;color:#dfe5f0}
+.basvur li::before{content:counter(b);display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--altin);color:#e3c98d;font-family:var(--bas);font-weight:800;border-radius:4px}
+.basvur li b{display:block;color:#fff;font-family:var(--bas)}
+.basvur .form-k{color:var(--yazi)}
+.basvur .form-k h2{color:var(--lac);font-size:1.45rem}
+@media (max-width:980px){
+  .dh{grid-template-columns:1fr;min-height:0}
+  .dh .sag{order:-1;height:360px}
+  .dh .sol{padding:48px 20px 104px}
+  .dh .etk-f{bottom:18px}
+  .hizli .ic{grid-template-columns:1fr 1fr}
+  .hizli a:nth-child(3){border-left:0}
+  .hizli a:nth-child(n+3){border-top:1px solid var(--cizgi)}
+  .rakam .ic{grid-template-columns:1fr 1fr;row-gap:28px}
+  .rakam .rk:nth-child(3){border-left:0;padding-left:0}
+  .anlayis,.hoca .ic,.basvur .ic,.sss2{grid-template-columns:1fr;gap:36px}
+  .hoca .yazi{padding:32px 24px}
+  .takvim{grid-template-columns:1fr}
+  .db-bas{flex-direction:column;align-items:start}
+  .pt-bas{display:none}
+  .pt-satir{grid-template-columns:1fr;gap:4px;padding:18px 20px 18px 26px}
+  .pt-ok{text-align:left;margin-top:6px}
+}
+@media (max-width:640px){
+  .dh .sag{height:290px}
+  .dh h1{font-size:2.1rem}
+  .dh .sol{padding:40px 20px 96px}
+  .db{padding-block:64px}
+  .hizli a{padding:18px 16px}
+  .adim4{grid-template-columns:1fr}
+  .hoca .foto{min-height:320px}
+  .hoca dl{grid-template-columns:1fr 1fr 1fr}
+  .hoca dt{font-size:1.2rem}
+  .rakam .rk{padding:0 16px}
+}
+</style>
+<section class="dh">
+  <div class="sol">
+    <p class="yil gir">2026-2027 eğitim yılı · kayıtlar açık</p>
+    <h1 class="gir d2">İlkokulda sağlam temel, yıl boyu canlı derslerle.</h1>
+    <p class="giris gir d3">Hakikat Öğretmen, 1-5. sınıf öğrencilerine Zoom'dan canlı Türkçe, Matematik, Fen Bilimleri, Sosyal Bilgiler ve İngilizce dersi veriyor.</p>
+    <div class="dugmeler gir d4"><a class="btn btn-altin" href="tanisma-dersi.html">Tanışma dersine başvur</a><a class="btn btn-cizgi" href="siniflar.html">Programları incele</a></div>
+  </div>
+  <div class="sag">
+    <img src="../g/ogretmen-1.jpg" alt="Hakikat Öğretmen çalışma odasında" width="1080" height="1350">
+    <p class="etk-f"><b>Hakikat Öğretmen</b>Meslekte 18. yıl</p>
+  </div>
+</section>
+<div class="hizli"><div class="w"><nav class="ic" aria-label="Hızlı erişim">
+  <a href="siniflar.html"><b>Sınıf programları</b><span>1-5. sınıf dersler, gün ve saatler</span><em>İncele →</em></a>
+  <a href="tanisma-dersi.html"><b>Ücretsiz tanışma dersi</b><span>Önce bir dersi görün, sonra karar verin</span><em>Başvur →</em></a>
+  <a href="kamplar.html"><b>Tatil kampları</b><span>Yarıyıl, ara tatil ve yaz</span><em>Takvim →</em></a>
+  <a href="kaynaklar.html"><b>Ücretsiz kaynaklar</b><span>Soru Atölyesi PDF'leri</span><em>İndir →</em></a>
+</nav></div></div>
+
+<section class="rakam"><div class="w ic">
+  <div class="rk"><b>32 hafta</b><span>yıllık program</span></div>
+  <div class="rk"><b>160</b><span>canlı ders, bir eğitim yılında</span></div>
+  <div class="rk"><b>18 yıl</b><span>öğretmenlik deneyimi</span></div>
+  <div class="rk"><b>5 sınıf</b><span>1'den 5'e, her biri ayrı grup</span></div>
+</div></section>
+
+<section class="db"><div class="w anlayis">
+  <div class="metin-d">
+    <h2>Eğitim anlayışımız</h2>
+    <p>Hakikat Öğretmen'in derslerinde konular yalnızca anlatılmaz. Soru çözümü, tekrar çalışmaları, PDF ödevler ve düzenli ölçme-değerlendirmeyle öğrenme kalıcı hâle gelir.</p>
+    <a class="ok-l" href="hakikat-ogretmen.html">Hakikat Öğretmen'i tanıyın</a>
+  </div>
+  <div class="adim4">
+    <div><small>01</small><h3>Konu anlatımı</h3><p>Konu, somut örneklerle adım adım kurulur.</p></div>
+    <div><small>02</small><h3>Soru çözümü</h3><p>Yeni nesil sorularla derste birlikte pekiştirilir.</p></div>
+    <div><small>03</small><h3>Tekrar ve PDF ödev</h3><p>Her dersten sonra soru seti gelir, kayıttan tekrar izlenir.</p></div>
+    <div><small>04</small><h3>Ölçme ve değerlendirme</h3><p>Düzenli değerlendirmeyle ilerleme takip edilir.</p></div>
+  </div>
+</div></section>
+
+<section class="db bant"><div class="w">
+  <div class="db-bas"><div><h2>2026-2027 sınıf programları</h2><p>21 Eylül 2026 - 5 Haziran 2027 · Zoom üzerinden canlı</p></div><a class="ok-l" href="siniflar.html">Bütün sınıflar</a></div>
+  {{PROGRAM_TABLO}}
+  <p class="pt-not">Ders saatleri paket görsellerinden alındı; kurulumda Hakikat Öğretmen'le teyit edilecek.</p>
+</div></section>
+
+<section class="db hoca"><div class="w ic">
+  <div class="foto"><img src="../g/ogretmen-2.jpg" alt="Hakikat Öğretmen velilere sesleniyor" width="1080" height="1350" loading="lazy"></div>
+  <div class="yazi">
+    <blockquote>"İnanırsan başarırsın."</blockquote>
+    <p>Meslekte 18. yılında olan Hakikat Öğretmen, Instagram'da velilere ve öğrencilere ücretsiz Soru Atölyesi PDF'leri paylaşıyor.</p>
+    <dl><div><dt>18 yıl</dt><dd>öğretmenlik</dd></div><div><dt>31,6 B</dt><dd>Instagram takipçisi</dd></div><div><dt>PDF</dt><dd>ücretsiz Soru Atölyesi</dd></div></dl>
+    <a class="btn btn-lac" href="hakikat-ogretmen.html">Hakikat Öğretmen</a>
+  </div>
+</div></section>
+
+<section class="db bant"><div class="w">
+  <div class="db-bas"><div><h2>Tatil kampları</h2><p>Öğrenciniz şu an hangi sınıftaysa o sınıfın kampına katılır.</p></div><a class="ok-l" href="kamplar.html">Kamp takvimi</a></div>
+  <div class="takvim">
+    <a href="kamplar.html"><span class="ad">Yarıyıl kampı</span><span class="t">25 Ocak - 5 Şubat 2027</span><small>Birinci dönemin konuları tekrar edilir.</small><span class="kalan">Kampa <b data-gun>--</b> gün kaldı</span></a>
+    <a href="kamplar.html"><span class="ad">Ara tatil kampı</span><span class="t">8 - 12 Mart 2027</span><small>Bir haftalık kısa ve yoğun tekrar.</small></a>
+    <a href="kamplar.html"><span class="ad">Yaz kampı</span><span class="t">Haziran - Temmuz 2027</span><small>Bir üst sınıfa hazırlık.</small></a>
+  </div>
+</div></section>
+
+<section class="db"><div class="w">
+  <div class="db-bas"><div><h2>Veli rehberi</h2><p>Okul takvimi, ders çalışma düzeni ve dönem soruları.</p></div><a class="ok-l" href="veli-rehberi.html">Bütün yazılar</a></div>
+  {{REHBER3}}
+</div></section>
+
+<section class="db bant"><div class="w sss2">
+  <div><h2>Sık sorulanlar</h2><p>Dersler, tanışma dersi, kamplar ve kayıt üzerine.</p><a class="ok-l" href="sss.html">Bütün sorular</a></div>
+  <div class="sss">{{SSS4}}</div>
+</div></section>
+
+<section class="basvur" id="tanisma"><div class="w ic">
+  <div>
+    <h2>Önce bir dersi görün, sonra karar verin.</h2>
+    <p>Ücretsiz tanışma dersinde çocuğunuz canlı derse katılır, siz de yanında izlersiniz.</p>
+    <ol><li><span><b>Başvurun</b>Sınıfı seçin, adınızı ve telefonunuzu yazın.</span></li><li><span><b>Onay WhatsApp'a gelsin</b>Ders günü ve Zoom bağlantısı mesajla gelir.</span></li><li><span><b>Derse katılın</b>Ardından sorularınızı Hakikat Öğretmen'e sorun.</span></li></ol>
+  </div>
+  {{FORM}}
+</div></section>
