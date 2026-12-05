@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Ana sayfa · Yön F · hakikatleogren.com</title>
+<meta name="description" content="1-5. sınıf canlı online dersler. Hakikat Öğretmen ile önce tanışma dersi, sonra karar.">
+<link rel="icon" href="../../img/hakikat-logo-ig.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Lexend:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="../site.css?v=4">
+<link rel="stylesheet" href="../bilesen.css?v=6">
+<link rel="stylesheet" href="../tema-f.css?v=3">
+<style>
+/* F · Açık Sınıf ana sayfası */
+.fh{position:relative;padding-block:56px 72px;overflow:hidden;background-color:#fbfbfa;background-image:linear-gradient(rgba(20,40,74,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(20,40,74,.055) 1px,transparent 1px);background-size:28px 28px;border-bottom:1px solid var(--cizgi)}
+.fh-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:56px;align-items:center}
+.fh h1{font-size:clamp(2.3rem,4.9vw,4rem);font-weight:800;line-height:1.06;letter-spacing:-.03em;max-width:13ch}
+.cember{position:relative;white-space:nowrap;display:inline-block}
+.cember svg{position:absolute;left:-6%;top:-14%;width:112%;height:132%;overflow:visible;pointer-events:none}
+.cember path{fill:none;stroke:var(--altin);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:no-preference){.cember path{stroke-dasharray:900;stroke-dashoffset:900;animation:ciz 1.3s .45s cubic-bezier(.65,0,.35,1) forwards}}
+@keyframes ciz{to{stroke-dashoffset:0}}
+.fh-alt{font-size:1.14rem;color:var(--yazi-2);max-width:48ch;margin:22px 0 0;font-weight:300}
+.fh-dug{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.fh-guven{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:.92rem;color:var(--yazi-2)}
+.fh-guven li{display:flex;align-items:center;gap:8px}
+.fh-guven li::before{content:"";width:16px;height:9px;border-left:2.5px solid var(--adacayi);border-bottom:2.5px solid var(--adacayi);transform:rotate(-45deg) translateY(-3px)}
+.fh-guven b{color:var(--yazi);font-weight:600}
+.fh-sag{position:relative;padding-top:92px}
+.fh-foto{margin:0;position:absolute;right:0;top:0;width:58%;border-radius:16px;overflow:hidden;aspect-ratio:4/4.7;box-shadow:0 30px 60px -40px rgba(20,40,74,.6)}
+.fh-foto img{width:100%;height:100%;object-fit:cover;object-position:78% 30%}
+.fh-foto figcaption{position:absolute;right:12px;top:12px;background:rgba(255,255,255,.95);color:var(--lac);font-size:.82rem;font-weight:600;border-radius:8px;padding:6px 10px}
+.fh-sag .panel{position:relative;z-index:2;width:min(420px,76%)}
+.fh-ok{position:absolute;left:4px;top:8px;display:flex;align-items:flex-start;gap:6px;color:var(--yazi-2);font-size:.9rem}
+.fh-ok svg{width:58px;height:70px;margin-top:8px}
+.fh-ok path{fill:none;stroke:var(--altin);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* bölüm başlığı */
+.ana-f .bl{padding-block:88px}
+.ana-f .yan{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+
+/* ders akışı + video */
+.akis-b{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center}
+
+/* öğretmen kartı */
+.ogr{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:0;background:#fff;border:1px solid var(--cizgi);border-radius:18px;overflow:hidden;box-shadow:var(--golge)}
+.ogr-foto{position:relative;min-height:100%}
+.ogr-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;aspect-ratio:4/4.2}
+.ogr-ic{padding:40px 44px;display:grid;gap:18px;align-content:center}
+.ogr-ic h2{font-size:clamp(1.7rem,3vw,2.3rem);font-weight:800}
+.kimlik{display:grid;grid-template-columns:minmax(0,1fr);margin:0;border-top:1px solid var(--cizgi)}
+.kimlik div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--cizgi);align-items:baseline}
+.kimlik dt{color:var(--soluk);font-size:.9rem}
+.kimlik dd{margin:0;font-weight:500}
+.ogr-soz{font-family:var(--bas);font-weight:700;font-size:1.3rem;color:var(--lac);position:relative;padding-left:22px}
+.ogr-soz::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:4px;border-radius:2px;background:var(--altin)}
+.ogr-dug{display:flex;gap:12px;flex-wrap:wrap}
+
+/* tanışma */
+.tan-b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:56px;align-items:start}
+.tan-b h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800}
+.tan-b .alt-yazi{color:var(--yazi-2);margin:14px 0 26px;max-width:52ch}
+.not3{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:0;counter-reset:n}
+.not3 li{counter-increment:n;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--cizgi)}
+.not3 li:last-child{border-bottom:1px solid var(--cizgi)}
+.not3 li::before{content:counter(n);width:36px;height:36px;border-radius:10px;border:1.5px solid var(--lac);display:grid;place-items:center;font-family:var(--bas);font-weight:800;color:var(--lac)}
+.not3 b{display:block;font-family:var(--bas);font-size:1.08rem}
+.not3 span{color:var(--yazi-2);font-size:.95rem}
+.basla-et{font-weight:600;margin-bottom:10px;display:block}
+.veli-not{background:#fff;border:1px solid var(--cizgi);border-radius:18px;padding:26px;box-shadow:var(--golge);position:relative}
+.veli-not .vn-bas{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--cizgi)}
+.veli-not .vn-bas img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 25%}
+.veli-not .vn-bas b{display:block;font-family:var(--bas)}
+.veli-not .vn-bas small{color:var(--soluk);font-size:.84rem}
+.balon{background:#eef3ea;border-radius:4px 16px 16px 16px;padding:16px 18px;margin-top:16px;font-size:.95rem;color:#24332b}
+.balon p{margin:0 0 8px}
+.balon ul{margin:0;padding-left:1.1rem}
+.balon li{margin:3px 0}
+.vn-alt{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:14px;font-size:.84rem;color:var(--soluk);flex-wrap:wrap}
+
+/* okul yılı */
+.kamp3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.kk{text-decoration:none;color:inherit;transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s;background:#fff;border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.kk:hover{transform:translateY(-3px);box-shadow:var(--golge)}
+.kk img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.kk div{padding:18px 20px;display:grid;gap:6px;align-content:start}
+.kk small{color:var(--soluk);font-size:.86rem}
+.kk h3{font-size:1.2rem}
+.kk p{margin:0;color:var(--yazi-2);font-size:.95rem}
+.kk .sayac{font-family:var(--bas);font-weight:800;color:var(--lac)}
+
+/* kimler için */
+.uygun{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.uygun > div{background:#fff;border:1px solid var(--cizgi);border-radius:16px;padding:30px}
+.uygun h3{font-size:1.25rem;margin-bottom:14px}
+.uygun ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.uygun li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;color:var(--yazi-2)}
+.uygun .evet li::before{content:"";width:13px;height:7px;margin-top:7px;border-left:2.5px solid var(--adacayi);border-bottom:2.5px solid var(--adacayi);transform:rotate(-45deg)}
+.uygun .hayir li::before{content:"";width:12px;height:2.5px;margin-top:12px;background:var(--kehribar);border-radius:2px}
+.uygun .hayir{background:transparent;border-style:dashed}
+
+/* kaynak + sss */
+.son-b{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+
+/* son çağrı */
+.son-cagri{background:var(--lac);color:#fff;border-radius:22px;padding:56px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px}
+.son-cagri h2{font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:800;color:#fff}
+.son-cagri p{color:#c9d3e6;margin:12px 0 0}
+.son-cagri .dg{display:flex;gap:12px;flex-wrap:wrap}
+.son-cagri .btn-altin{background:#fff;color:var(--lac)}
+.son-cagri .btn-cizgi{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.son-cagri .btn-cizgi:hover{box-shadow:inset 0 0 0 1.5px #fff}
+
+@media (max-width:1180px){
+  .fh-sag .panel{width:min(400px,82%)}
+}
+@media (max-width:980px){
+  .fh-in,.akis-b,.tan-b,.son-b,.ogr{grid-template-columns:minmax(0,1fr)}
+  .fh-in{gap:34px}
+  .fh h1{max-width:16ch}
+  .fh-sag{padding-top:0}
+  .fh-foto{position:relative;width:100%;aspect-ratio:16/11}
+  .fh-sag .panel{width:auto;margin:-70px 14px 0}
+  .fh-ok{display:none}
+  .ogr-foto img{aspect-ratio:16/11}
+  .kamp3{grid-template-columns:minmax(0,1fr)}
+  .son-cagri{grid-template-columns:minmax(0,1fr);padding:38px 28px}
+}
+@media (max-width:640px){
+  .fh{padding-block:34px 48px}
+  .ana-f .bl{padding-block:64px}
+  .uygun{grid-template-columns:minmax(0,1fr)}
+  .ogr-ic{padding:28px 22px}
+  .kimlik div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .fh-sag .panel{margin:-48px 0 0}
+}
+</style>
+</head>
+<body>
+<div class="ornek-serit">Tasarım yönü F · Açık Sınıf · örnek site · <a href="../index.html">Yönleri karşılaştır</a></div>
+<header class="ust"><div class="w">
+  <a class="logo" href="index.html" aria-label="hakikat'le öğren ana sayfa"><b>hakikat<i>'</i>le</b><b>öğren</b><span class="kalem"></span></a>
+  <nav aria-label="Ana menü"><a href="siniflar.html">Sınıflar</a><a href="nasil-isler.html">Nasıl işler</a><a href="kamplar.html">Kamplar</a><a href="hakikat-ogretmen.html">Hakikat Öğretmen</a><a href="kaynaklar.html">Kaynaklar</a><a href="kayit-iletisim.html">İletişim</a></nav>
+  <span class="sp"></span>
+  <a class="btn btn-altin" href="tanisma-dersi.html">Tanışma dersine başvur</a>
+  <button class="menu-dug" aria-label="Menüyü aç" aria-expanded="false">≡</button>
+</div></header>
+<div class="mpanel"><nav aria-label="Mobil menü"><button class="kapat" aria-label="Menüyü kapat">×</button><a href="index.html">Ana sayfa</a><a href="siniflar.html">Sınıflar</a><a href="nasil-isler.html">Nasıl işler</a><a href="kamplar.html">Kamplar</a><a href="hakikat-ogretmen.html">Hakikat Öğretmen</a><a href="kaynaklar.html">Kaynaklar</a><a href="kayit-iletisim.html">İletişim</a><a href="veli-rehberi.html">Veli Rehberi</a><a href="tanisma-dersi.html">Tanışma dersi</a><a href="veli-yorumlari.html">Veli yorumları</a><a href="sss.html">Sık sorulanlar</a><a class="btn btn-altin" href="tanisma-dersi.html">Tanışma dersine başvur</a></nav></div>
+
+<main class="ana-f">
+<section class="fh">
+  <div class="w fh-in">
+    <div>
+      <h1 class="gir">İlkokul canlı derslerinde her şey <span class="cember">baştan belli.<svg viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><path d="M262 20 C 210 4, 70 2, 22 26 C -6 42, 8 74, 70 82 C 150 92, 268 84, 292 56 C 306 38, 284 18, 230 12"/></svg></span></h1>
+      <p class="fh-alt gir d2">Hakikat Öğretmen'le 1-5. sınıf Zoom dersleri. Sınıfınızı seçin; dersleri, gün ve saatleri, ücreti hemen görün. Önce ücretsiz tanışma dersi, sonra karar.</p>
+      <div class="fh-dug gir d3"><a class="btn btn-altin" href="tanisma-dersi.html">Tanışma dersine başvur</a><a class="btn btn-cizgi" href="#program">Haftalık programı gör</a></div>
+      <ul class="fh-guven gir d4"><li><b>Ücretsiz</b> tanışma dersi</li><li><b>Kayıttan</b> izlenen dersler</li><li><b>Taksitli</b> ödeme</li></ul>
+    </div>
+    <div class="fh-sag">
+      <figure class="fh-foto"><img src="../g/ogretmen-1.jpg" alt="Hakikat Öğretmen çalışma odasında, kamera karşısında" width="1170" height="1114"><figcaption>Hakikat Öğretmen · Meslekte 18. yıl</figcaption></figure>
+      <div class="fh-ok" aria-hidden="true"><span>Sınıfınızı seçin</span><svg viewBox="0 0 58 70"><path d="M6 6 C 30 4, 44 22, 40 60"/><path d="M31 52 L 40 62 L 48 51"/></svg></div>
+      <div class="panel" data-panel><div class="panel-sekme" role="tablist" aria-label="Sınıf seçin"><button type="button" role="tab" id="sek1" class="s1" aria-selected="false" tabindex="-1" data-sinif="1"><b>1</b><span>. sınıf</span></button><button type="button" role="tab" id="sek2" class="s2" aria-selected="false" tabindex="-1" data-sinif="2"><b>2</b><span>. sınıf</span></button><button type="button" role="tab" id="sek3" class="s3" aria-selected="false" tabindex="-1" data-sinif="3"><b>3</b><span>. sınıf</span></button><button type="button" role="tab" id="sek4" class="s4" aria-selected="true" tabindex="0" data-sinif="4"><b>4</b><span>. sınıf</span></button><button type="button" role="tab" id="sek5" class="s5" aria-selected="false" tabindex="-1" data-sinif="5"><b>5</b><span>. sınıf</span></button></div><div class="pi s1" data-pi="1" role="tabpanel" aria-label="1. sınıf" hidden>
+  <div class="pi-bas"><b>1. sınıf</b><span>2026-2027 · ön kayıt</span></div>
+  <p class="pi-bos">Program hazırlanıyor. Ön kayıt bırakın, açıldığında ilk siz haberdar olun.</p>
+  <div class="mini-hafta" role="img" aria-label="Ders günleri: yakında"><span>Pt</span><span>Sa</span><span>Ça</span><span>Pe</span><span>Cu</span><span>Ct</span><span>Pz</span></div>
+  <div class="pi-dug"><a class="btn btn-altin" href="sinif-1.html">Ön kayıt bırak</a></div>
+</div><div class="pi s2" data-pi="2" role="tabpanel" aria-label="2. sınıf" hidden>
+  <div class="pi-bas"><b>2. sınıf</b><span>Yıllık canlı program · 2026-2027</span></div>
+  <div class="pi-ders"><span>Türkçe</span><span>Matematik</span><span>İngilizce</span></div>
+  <ul class="pi-gun"><li><span>Pazartesi</span><b>18.50–19.30</b><em>40 dk</em></li><li><span>Çarşamba</span><b>18.30–20.00</b><em>90 dk</em></li><li><span>Cumartesi</span><b>10.00–11.30</b><em>90 dk</em></li></ul>
+  <div class="pi-orta"><div class="mini-hafta" role="img" aria-label="Ders günleri: Pazartesi, Çarşamba, Cumartesi"><span class=on>Pt</span><span>Sa</span><span class=on>Ça</span><span>Pe</span><span>Cu</span><span class=on>Ct</span><span>Pz</span></div><span>Haftada 3 gün · 3 sa 40 dk</span></div>
+  <div class="pi-fiyat"><b>17.900 TL</b><span>yıllık · 1.491,67 TL'den taksit</span></div>
+  <div class="pi-dug"><a class="btn btn-altin" href="tanisma-dersi.html?sinif=2">Bu sınıfla tanışma dersi</a><a class="pi-link" href="sinif-2.html">Programın tamamı →</a></div>
+</div><div class="pi s3" data-pi="3" role="tabpanel" aria-label="3. sınıf" hidden>
+  <div class="pi-bas"><b>3. sınıf</b><span>Yıllık canlı program · 2026-2027</span></div>
+  <div class="pi-ders"><span>Türkçe</span><span>Matematik</span><span>İngilizce</span><span>Fen Bilimleri</span></div>
+  <ul class="pi-gun"><li><span>Pazartesi</span><b>18.50–19.30</b><em>40 dk</em></li><li><span>Salı</span><b>18.30–20.00</b><em>90 dk</em></li><li><span>Cuma</span><b>18.30–20.00</b><em>90 dk</em></li></ul>
+  <div class="pi-orta"><div class="mini-hafta" role="img" aria-label="Ders günleri: Pazartesi, Salı, Cuma"><span class=on>Pt</span><span class=on>Sa</span><span>Ça</span><span>Pe</span><span class=on>Cu</span><span>Ct</span><span>Pz</span></div><span>Haftada 3 gün · 3 sa 40 dk</span></div>
+  <div class="pi-fiyat"><b>17.900 TL</b><span>yıllık · 1.491,67 TL'den taksit</span></div>
+  <div class="pi-dug"><a class="btn btn-altin" href="tanisma-dersi.html?sinif=3">Bu sınıfla tanışma dersi</a><a class="pi-link" href="sinif-3.html">Programın tamamı →</a></div>
+</div><div class="pi s4" data-pi="4" role="tabpanel" aria-label="4. sınıf">
+  <div class="pi-bas"><b>4. sınıf</b><span>Yıllık canlı program · 2026-2027</span></div>
+  <div class="pi-ders"><span>Türkçe</span><span>Matematik</span><span>Fen Bilimleri</span><span>Sosyal Bilgiler</span><span>İngilizce</span></div>
+  <ul class="pi-gun"><li><span>Pazartesi</span><b>18.30–20.00</b><em>90 dk</em></li><li><span>Salı</span><b>20.00–20.40</b><em>40 dk</em></li><li><span>Perşembe</span><b>18.30–20.00</b><em>90 dk</em></li></ul>
+  <div class="pi-orta"><div class="mini-hafta" role="img" aria-label="Ders günleri: Pazartesi, Salı, Perşembe"><span class=on>Pt</span><span class=on>Sa</span><span>Ça</span><span class=on>Pe</span><span>Cu</span><span>Ct</span><span>Pz</span></div><span>Haftada 3 gün · 3 sa 40 dk</span></div>
+  <div class="pi-fiyat"><b>17.900 TL</b><span>yıllık · 1.491,67 TL'den taksit</span></div>
+  <div class="pi-dug"><a class="btn btn-altin" href="tanisma-dersi.html?sinif=4">Bu sınıfla tanışma dersi</a><a class="pi-link" href="sinif-4.html">Programın tamamı →</a></div>
+</div><div class="pi s5" data-pi="5" role="tabpanel" aria-label="5. sınıf" hidden>
+  <div class="pi-bas"><b>5. sınıf</b><span>Yıllık canlı program · 2026-2027</span></div>
+  <div class="pi-ders"><span>Türkçe</span><span>Matematik</span></div>
+  <ul class="pi-gun"><li><span>Cumartesi</span><b>17.00–18.30</b><em>90 dk</em></li><li><span>Pazar</span><b>17.00–18.30</b><em>90 dk</em></li></ul>
+  <div class="pi-orta"><div class="mini-hafta" role="img" aria-label="Ders günleri: Cumartesi, Pazar"><span>Pt</span><span>Sa</span><span>Ça</span><span>Pe</span><span>Cu</span><span class=on>Ct</span><span class=on>Pz</span></div><span>Haftada 2 gün · 3 sa</span></div>
+  <div class="pi-fiyat"><b>17.900 TL</b><span>yıllık · 1.491,67 TL'den taksit</span></div>
+  <div class="pi-dug"><a class="btn btn-altin" href="tanisma-dersi.html?sinif=5">Bu sınıfla tanışma dersi</a><a class="pi-link" href="sinif-5.html">Programın tamamı →</a></div>
+</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="bl" id="sorular"><div class="w">
+  <div class="f-bas"><h2>Velilerin ilk sorduğu altı soru</h2><p>Kayıttan önce en çok sorulanların cevabı, tek bakışta. Fazlası sık sorulanlarda.</p></div>
+  <div class="soru6"><div class="sc"><h3>Ders hangi gün, hangi saatte?</h3><p>Her sınıfın sabit ders günleri var. Örneğin 4. sınıf: Pazartesi 18.30, Salı 20.00, Perşembe 18.30.</p><a class="sc-l" href="#program">Haftalık programı gör →</a></div><div class="sc"><h3>Ders kaçarsa ne olur?</h3><p>Bütün derslerin kaydı izlenebilir. Çocuğunuz kaçırdığı dersi kayıttan izler.</p><a class="sc-l" href="sss.html">Sık sorulanlar →</a></div><div class="sc"><h3>Ücret ne kadar, neler dahil?</h3><p>Yıllık 17.900 TL, 1.491,67 TL'den başlayan taksitlerle. Canlı dersler, PDF ödevler, kayıttan izleme ve ölçme-değerlendirme dahil.</p><a class="sc-l" href="kayit-iletisim.html">Kayıt ve ödeme →</a></div><div class="sc bos"><h3>Dersleri kim anlatıyor?</h3><p>Dersleri kimin anlattığı burada açıkça yazacak. Velilerin en çok sorduğu konu öğretmenin değişip değişmediği.</p><span class="tey" title="Hakikat Öğretmen ile netleşecek">teyit edilecek</span></div><div class="sc bos"><h3>Grup kaç kişi?</h3><p>Grup mevcudu burada rakamla yazacak; doluluk da panelden güncellenebilir.</p><span class="tey" title="Hakikat Öğretmen ile netleşecek">teyit edilecek</span></div><div class="sc bos"><h3>Vazgeçersem ne olur?</h3><p>İade ve ayrılma kuralı fiyatın hemen yanında, yazılı olarak yer alacak.</p><span class="tey" title="Hakikat Öğretmen ile netleşecek">teyit edilecek</span></div></div>
+  <p class="not-k lejant"><span class="tey" title="Hakikat Öğretmen ile netleşecek">teyit edilecek</span> işaretli cevaplar Hakikat Öğretmen ile netleşip yazılacak.</p>
+</div></section>
+
+<section class="bl kareli" id="program"><div class="w">
+  <div class="f-bas"><h2>Haftalık program</h2><p>Her sınıfın sabit ders günleri var. Sınıfınızı seçin, bir derse dokunun; isterseniz ders saatlerini telefonunuzun takvimine ekleyin.</p></div>
+  <div class="hf" data-hafta><div class="hf-filtre" role="group" aria-label="Sınıfa göre süz"><button type="button" aria-pressed="true" data-f="0">Hepsi</button><button type="button" class="s1" aria-pressed="false" data-f="1">1. sınıf</button><button type="button" class="s2" aria-pressed="false" data-f="2">2. sınıf</button><button type="button" class="s3" aria-pressed="false" data-f="3">3. sınıf</button><button type="button" class="s4" aria-pressed="false" data-f="4">4. sınıf</button><button type="button" class="s5" aria-pressed="false" data-f="5">5. sınıf</button></div><div class="hafta" data-secili="0"><div class="gun"><h3>Pazartesi</h3><div class="gun-ic"><button type="button" class="blok s4" data-sinif="4" data-g="Pazartesi" data-sa="18.30 - 20.00"><b>4. sınıf</b><span>18.30–20.00</span><small>90 dk</small></button><button type="button" class="blok s2" data-sinif="2" data-g="Pazartesi" data-sa="18.50 - 19.30"><b>2. sınıf</b><span>18.50–19.30</span><small>40 dk</small></button><button type="button" class="blok s3" data-sinif="3" data-g="Pazartesi" data-sa="18.50 - 19.30"><b>3. sınıf</b><span>18.50–19.30</span><small>40 dk</small></button></div></div><div class="gun"><h3>Salı</h3><div class="gun-ic"><button type="button" class="blok s3" data-sinif="3" data-g="Salı" data-sa="18.30 - 20.00"><b>3. sınıf</b><span>18.30–20.00</span><small>90 dk</small></button><button type="button" class="blok s4" data-sinif="4" data-g="Salı" data-sa="20.00 - 20.40"><b>4. sınıf</b><span>20.00–20.40</span><small>40 dk</small></button></div></div><div class="gun"><h3>Çarşamba</h3><div class="gun-ic"><button type="button" class="blok s2" data-sinif="2" data-g="Çarşamba" data-sa="18.30 - 20.00"><b>2. sınıf</b><span>18.30–20.00</span><small>90 dk</small></button></div></div><div class="gun"><h3>Perşembe</h3><div class="gun-ic"><button type="button" class="blok s4" data-sinif="4" data-g="Perşembe" data-sa="18.30 - 20.00"><b>4. sınıf</b><span>18.30–20.00</span><small>90 dk</small></button></div></div><div class="gun"><h3>Cuma</h3><div class="gun-ic"><button type="button" class="blok s3" data-sinif="3" data-g="Cuma" data-sa="18.30 - 20.00"><b>3. sınıf</b><span>18.30–20.00</span><small>90 dk</small></button></div></div><div class="gun"><h3>Cumartesi</h3><div class="gun-ic"><button type="button" class="blok s2" data-sinif="2" data-g="Cumartesi" data-sa="10.00 - 11.30"><b>2. sınıf</b><span>10.00–11.30</span><small>90 dk</small></button><button type="button" class="blok s5" data-sinif="5" data-g="Cumartesi" data-sa="17.00 - 18.30"><b>5. sınıf</b><span>17.00–18.30</span><small>90 dk</small></button></div></div><div class="gun"><h3>Pazar</h3><div class="gun-ic"><button type="button" class="blok s5" data-sinif="5" data-g="Pazar" data-sa="17.00 - 18.30"><b>5. sınıf</b><span>17.00–18.30</span><small>90 dk</small></button></div></div></div>
+<div class="hf-detay" aria-live="polite"><p>Bir ders bloğuna dokunun. O grubun dersleri ve haftalık saatleri burada açılır; ders saatlerini telefonunuzun takvimine de ekleyebilirsiniz.</p></div>
+<p class="not-k">Saatler paket görsellerinden alındı, kurulumda teyit edilir. 1. sınıf programı hazırlanıyor. Kamp günleri ayrı duyurulur.</p></div>
+</div></section>
+
+<section class="bl"><div class="w akis-b">
+  <div>
+    <div class="f-bas"><h2>Bir ders nasıl geçer</h2><p>Konular yalnızca anlatılmaz; soru çözümü, tekrar, PDF ödev ve düzenli ölçme-değerlendirmeyle pekiştirilir.</p></div>
+    <div class="akis">
+  <div class="akis-g"><span class="akis-et">Derste</span><div class="akis-p"><b>1</b><h3>Konu anlatımı</h3><p>Konu canlı derste anlatılır.</p></div><div class="akis-p"><b>2</b><h3>Soru çözümü</h3><p>Ardından birlikte soru çözülür.</p></div></div>
+  <div class="akis-g sonra"><span class="akis-et">Dersten sonra</span><div class="akis-p"><b>3</b><h3>Tekrar ve PDF ödev</h3><p>Tekrar çalışması ve PDF ödev gelir.</p></div><div class="akis-p"><b>4</b><h3>Ölçme ve kayıt</h3><p>İlerleme düzenli ölçülür; kaçırılan ders kayıttan izlenir.</p></div></div>
+</div>
+    <p style="margin-top:22px"><a class="sc-l" href="nasil-isler.html">Zoom'a ilk giriş ve hazırlık listesi →</a></p>
+  </div>
+  <div class="vid"><img src="../g/ogretmen-3.jpg" alt="Hakikat Öğretmen bir derste konu anlatıyor" width="1006" height="822" loading="lazy"><span><i></i>Bir dersten 60 saniye</span></div>
+</div></section>
+
+<section class="bl kareli"><div class="w">
+  <div class="ogr">
+    <div class="ogr-foto"><img src="../g/ogretmen-2.jpg" alt="Hakikat Öğretmen velilere sesleniyor" width="1170" height="1253" loading="lazy"></div>
+    <div class="ogr-ic">
+      <h2>Hakikat Öğretmen</h2>
+      <dl class="kimlik">
+        <div><dt>Deneyim</dt><dd>Meslekte 18. yıl</dd></div>
+        <div><dt>Sınıflar</dt><dd>1-5. sınıf, canlı Zoom dersleri</dd></div>
+        <div><dt>Ücretsiz içerik</dt><dd>Soru Atölyesi PDF'leri, Instagram'da 31,6 B takipçi</dd></div>
+        <div><dt>Eğitim ve belgeler</dt><dd><span class="tey" title="Hakikat Öğretmen ile netleşecek">teyit edilecek</span></dd></div>
+      </dl>
+      <p class="ogr-soz">"İnanırsan başarırsın."</p>
+      <div class="ogr-dug"><a class="btn btn-altin" href="hakikat-ogretmen.html">Hakikat Öğretmen'i tanıyın</a><a class="btn btn-cizgi" href="tanisma-dersi.html">Tanışma dersi</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="bl" id="tanisma"><div class="w tan-b">
+  <div>
+    <h2>Önce tanışma dersi. Karar sizin.</h2>
+    <p class="alt-yazi">Çocuğunuz bir canlı derse katılır, siz yanında izlersiniz. Başvuru bir dakika sürer.</p>
+    <ol class="not3"><li><div><b>Sınıfı ve saati seçin</b><span>Seçenekler sınıfınızın gerçek ders saatlerinden gelir.</span></div></li><li><div><b>Onay WhatsApp'a gelsin</b><span>Ders günü ve Zoom bağlantısı mesajla gelir.</span></div></li><li><div><b>Derse katılın</b><span>Sonrasında ısrarla aramayız; karar sizin.</span></div></li></ol>
+    <span class="basla-et">Sınıfınızı seçerek başlayın</span>
+    <div class="basla" role="group" aria-label="Sınıfınızı seçerek başlayın"><a class="s1" href="tanisma-dersi.html?sinif=1"><b>1</b><span>. sınıf</span></a><a class="s2" href="tanisma-dersi.html?sinif=2"><b>2</b><span>. sınıf</span></a><a class="s3" href="tanisma-dersi.html?sinif=3"><b>3</b><span>. sınıf</span></a><a class="s4" href="tanisma-dersi.html?sinif=4"><b>4</b><span>. sınıf</span></a><a class="s5" href="tanisma-dersi.html?sinif=5"><b>5</b><span>. sınıf</span></a></div>
+  </div>
+  <div class="veli-not">
+    <div class="vn-bas"><img src="../g/ogretmen-2.jpg" alt="" width="1170" height="1253" loading="lazy"><div><b>Hakikat Öğretmen</b><small>Tanışma dersinden sonra · örnek veli notu</small></div></div>
+    <div class="balon"><p>Merhaba, bugünkü tanışma dersine katıldığınız için teşekkürler.</p><ul><li><b>Derste:</b> kesirlerde birlikte soru çözdük, derse istekle katıldı.</li><li><b>Güçlü yanı:</b> işlem adımlarını sesli anlatıyor.</li><li><b>Önerim:</b> haftada iki kısa tekrar.</li></ul></div>
+    <div class="vn-alt"><span>Örnek metindir; içerik Hakikat Öğretmen ile belirlenecek.</span><span class="tey" title="Hakikat Öğretmen ile netleşecek">teyit edilecek</span></div>
+  </div>
+</div></section>
+
+<section class="bl kareli" id="kamplar"><div class="w">
+  <div class="f-bas"><h2>Okul yılı ve kamplar</h2><p>Yıllık program okul takvimiyle birlikte ilerler; tatillerde kısa, yoğun tekrar kampları var.</p></div>
+  <div class="yil" data-bas="2026-09-01" data-son="2027-07-31">
+  <div class="yil-ay" style="grid-template-columns:30fr 31fr 30fr 31fr 31fr 28fr 31fr 30fr 31fr 30fr 31fr"><span>Eyl</span><span>Eki</span><span>Kas</span><span>Ara</span><span>Oca</span><span>Şub</span><span>Mar</span><span>Nis</span><span>May</span><span>Haz</span><span>Tem</span></div>
+  <div class="yil-sira"><span class="ys-ad">Yıllık program</span><div class="ys-iz"><span class="cb prog" style="left:6.01%;width:77.17%"><b>21 Eylül - 5 Haziran · 32 hafta</b></span></div></div>
+  <div class="yil-sira"><span class="ys-ad">Kamplar</span><div class="ys-iz"><span class="cb kamp k1" style="left:43.84%;width:3.309999999999995%"><b>Yarıyıl</b></span><span class="cb kamp k2" style="left:56.46%;width:1.2%"><b>Ara tatil</b></span><span class="cb kamp k3" style="left:83.78%;width:16.22%"><b>Yaz</b></span></div></div>
+  <span class="bugun" hidden><i>Bugün</i></span>
+  <p class="yil-not">Kamplar: yarıyıl 25 Ocak - 5 Şubat · ara tatil 8 - 12 Mart · yaz Haziran - Temmuz</p>
+</div>
+  <div class="kamp3">
+    <a class="kk" href="kamplar.html"><img src="../g/kis-pencere.jpg" alt="Kar yağarken masasında ders çalışan çocuk" width="1200" height="900" loading="lazy"><div><small>25 Ocak - 5 Şubat 2027</small><h3>Yarıyıl kampı</h3><p>Birinci dönem tekrar edilir, ikinci döneme hazır başlanır.</p><p>Başlamasına <span class="sayac" data-gun>--</span> gün</p></div></a>
+    <a class="kk" href="kamplar.html"><img src="../g/defter-el.jpg" alt="Kareli deftere işlem yazan çocuk eli" width="1200" height="900" loading="lazy"><div><small>8 - 12 Mart 2027</small><h3>Ara tatil kampı</h3><p>Bir haftalık kısa ve yoğun tekrar.</p></div></a>
+    <a class="kk" href="kamplar.html"><img src="../g/kiz-gunisigi.jpg" alt="Gün ışığında dizüstü bilgisayarla ders izleyen kız" width="1200" height="900" loading="lazy"><div><small>Haziran - Temmuz 2027</small><h3>Yaz kampı</h3><p>Yeni yıla, bir üst sınıfa hazırlık.</p></div></a>
+  </div>
+</div></section>
+
+<section class="bl"><div class="w">
+  <div class="f-bas"><h2>Kimler için uygun?</h2><p>Karar vermeden önce dürüst bir eşleşme.</p></div>
+  <div class="uygun">
+    <div class="evet"><h3>Size uygun, eğer</h3><ul><li>Okulda işlenen konuların düzenli tekrar edilmesini istiyorsanız</li><li>Çocuğunuz akşamları ya da hafta sonu ekran başına geçebiliyorsa</li><li>Soru çözerek pekiştirmeyi ve PDF ödevle çalışmayı önemsiyorsanız</li><li>Ders kaçtığında kayıttan izleme imkânı sizin için önemliyse</li></ul></div>
+    <div class="hayir"><h3>Size uymayabilir, eğer</h3><ul><li>Yalnızca birebir özel ders arıyorsanız (dersler grup hâlinde)</li><li>Sabit ders saatleri hiçbir şekilde programınıza uymuyorsa</li><li>Yüz yüze ders şartsa (dersler yalnızca Zoom'da)</li></ul></div>
+  </div>
+</div></section>
+
+<section class="bl kareli"><div class="w son-b">
+  <div><div class="f-bas"><h2>Ücretsiz kaynaklar</h2><p>Instagram'daki Soru Atölyesi PDF'leri, sınıfa ve derse göre.</p></div><div class="f-pdf"><a class="fp s5" href="kaynaklar.html"><span class="fp-no">5</span><span><small>5. sınıf · Matematik</small><b>Genel tekrar</b></span><span class="fp-i" aria-hidden="true">PDF</span></a><a class="fp s4" href="kaynaklar.html"><span class="fp-no">4</span><span><small>4. sınıf · Matematik</small><b>Onluğa ve yüzlüğe yuvarlama</b></span><span class="fp-i" aria-hidden="true">PDF</span></a><a class="fp s2" href="kaynaklar.html"><span class="fp-no">2</span><span><small>2. sınıf · Matematik</small><b>Genel tekrar</b></span><span class="fp-i" aria-hidden="true">PDF</span></a></div><p style="margin-top:18px"><a class="sc-l" href="kaynaklar.html">Bütün kaynaklar →</a></p></div>
+  <div class="sss"><div class="f-bas" style="margin-bottom:10px"><h2>Sık sorulanlar</h2></div><details open><summary>Ders kaçarsa ne olur?</summary><p>Bütün derslerin kayıtları izlenebilir.</p></details><details><summary>Tanışma dersi ücretli mi?</summary><p>Hayır, ücretsizdir. Çocuğunuz dersi bir kez deneyimler, sonra karar verirsiniz.</p></details><details><summary>Derse katılmak için ne gerekir?</summary><p>Bilgisayar ya da tablet, internet bağlantısı ve Zoom uygulaması yeterlidir.</p></details><details><summary>Taksit yapılıyor mu?</summary><p>Evet, kartla taksitli ödeme yapılabilir.</p></details><details><summary>Hangi sınıfın kampına katılmalıyım?</summary><p>Öğrenciniz şu an hangi sınıfa gidiyorsa o sınıfın kampına katılmalısınız.</p></details><details><summary>Çocuğum derste görülüyor ve söz alabiliyor mu?</summary><p>Kamera ve söz alma düzeni burada açıkça yazacak. <span class="tey" title="Hakikat Öğretmen ile netleşecek">teyit edilecek</span></p></details><p style="margin-top:18px"><a class="sc-l" href="sss.html">Bütün sorular →</a></p></div>
+</div></section>
+
+<section class="bl"><div class="w">
+  <div class="son-cagri"><div><h2>Önce tanışalım.</h2><p>Ücretsiz tanışma dersine başvurun ya da sorunuzu WhatsApp'tan yazın.</p></div><div class="dg"><a class="btn btn-altin" href="tanisma-dersi.html">Tanışma dersine başvur</a><a class="btn btn-cizgi" href="#">WhatsApp'tan sor</a></div></div>
+</div></section>
+</main>
+<footer class="alt"><div class="w">
+  <div><a class="logo acik" href="index.html"><b>hakikat<i>'</i>le</b><b>öğren</b><span class="kalem"></span></a><p style="margin-top:16px;max-width:30ch">1-5. sınıf canlı online dersler. Hakikat Öğretmen.</p></div>
+  <div><p class="alt-bas">Sınıflar</p><ul><li><a href="sinif-1.html">1. sınıf</a></li><li><a href="sinif-2.html">2. sınıf</a></li><li><a href="sinif-3.html">3. sınıf</a></li><li><a href="sinif-4.html">4. sınıf</a></li><li><a href="sinif-5.html">5. sınıf</a></li></ul></div>
+  <div><p class="alt-bas">Site</p><ul><li><a href="nasil-isler.html">Nasıl işler</a></li><li><a href="kamplar.html">Kamplar</a></li><li><a href="tanisma-dersi.html">Tanışma dersi</a></li><li><a href="veli-yorumlari.html">Veli yorumları</a></li><li><a href="kaynaklar.html">Ücretsiz kaynaklar</a></li><li><a href="veli-rehberi.html">Veli rehberi</a></li><li><a href="sss.html">Sık sorulanlar</a></li></ul></div>
+  <div><p class="alt-bas">İletişim</p><ul><li>0551 354 12 05</li><li><a href="#">WhatsApp</a></li><li><a href="#">Instagram</a></li><li><a href="#">YouTube</a></li><li><a href="kayit-iletisim.html">Kayıt ve iletişim</a></li></ul></div>
+  
+  <p class="not">Örnek tasarımdır. Öğretmen fotoğrafları kendi videolarından, çocuk ve veli fotoğrafları temsilî görsellerden alındı. Logo seçimi bekliyor (Öneri 4). Fiyat ve ders saatleri bugünkü siteden ve paket görsellerinden alındı, kurulumda teyit edilir.</p>
+</div></footer>
+<div class="alt-cta"><a class="wa-k" href="#" aria-label="WhatsApp'tan yazın"><img src="https://cdn.simpleicons.org/whatsapp/ffffff" alt="" width="28" height="28"></a><a class="btn btn-altin" href="tanisma-dersi.html">Tanışma dersine başvur</a></div>
+<a class="wa-yuzen" href="#" aria-label="WhatsApp'tan yazın"><img src="https://cdn.simpleicons.org/whatsapp/ffffff" alt="" width="28" height="28"></a>
+<script src="../site.js?v=1"></script>
+<script type="application/json" id="sinif-veri">{"siniflar": [{"no": 1, "dersler": [], "gunler": []}, {"no": 2, "dersler": ["Türkçe", "Matematik", "İngilizce"], "gunler": [["Pazartesi", "18.50 - 19.30"], ["Çarşamba", "18.30 - 20.00"], ["Cumartesi", "10.00 - 11.30"]]}, {"no": 3, "dersler": ["Türkçe", "Matematik", "İngilizce", "Fen Bilimleri"], "gunler": [["Pazartesi", "18.50 - 19.30"], ["Salı", "18.30 - 20.00"], ["Cuma", "18.30 - 20.00"]]}, {"no": 4, "dersler": ["Türkçe", "Matematik", "Fen Bilimleri", "Sosyal Bilgiler", "İngilizce"], "gunler": [["Pazartesi", "18.30 - 20.00"], ["Salı", "20.00 - 20.40"], ["Perşembe", "18.30 - 20.00"]]}, {"no": 5, "dersler": ["Türkçe", "Matematik"], "gunler": [["Cumartesi", "17.00 - 18.30"], ["Pazar", "17.00 - 18.30"]]}], "bas": "2026-09-21", "son": "2027-06-05"}</script>
+<script src="../f.js?v=1"></script>
+</body>
+</html>

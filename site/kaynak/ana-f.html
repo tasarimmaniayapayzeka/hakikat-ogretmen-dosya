@@ -1,0 +1,221 @@
+<style>
+/* F · Açık Sınıf ana sayfası */
+.fh{position:relative;padding-block:56px 72px;overflow:hidden;background-color:#fbfbfa;background-image:linear-gradient(rgba(20,40,74,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(20,40,74,.055) 1px,transparent 1px);background-size:28px 28px;border-bottom:1px solid var(--cizgi)}
+.fh-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:56px;align-items:center}
+.fh h1{font-size:clamp(2.3rem,4.9vw,4rem);font-weight:800;line-height:1.06;letter-spacing:-.03em;max-width:13ch}
+.cember{position:relative;white-space:nowrap;display:inline-block}
+.cember svg{position:absolute;left:-6%;top:-14%;width:112%;height:132%;overflow:visible;pointer-events:none}
+.cember path{fill:none;stroke:var(--altin);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:no-preference){.cember path{stroke-dasharray:900;stroke-dashoffset:900;animation:ciz 1.3s .45s cubic-bezier(.65,0,.35,1) forwards}}
+@keyframes ciz{to{stroke-dashoffset:0}}
+.fh-alt{font-size:1.14rem;color:var(--yazi-2);max-width:48ch;margin:22px 0 0;font-weight:300}
+.fh-dug{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.fh-guven{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:.92rem;color:var(--yazi-2)}
+.fh-guven li{display:flex;align-items:center;gap:8px}
+.fh-guven li::before{content:"";width:16px;height:9px;border-left:2.5px solid var(--adacayi);border-bottom:2.5px solid var(--adacayi);transform:rotate(-45deg) translateY(-3px)}
+.fh-guven b{color:var(--yazi);font-weight:600}
+.fh-sag{position:relative;padding-top:92px}
+.fh-foto{margin:0;position:absolute;right:0;top:0;width:58%;border-radius:16px;overflow:hidden;aspect-ratio:4/4.7;box-shadow:0 30px 60px -40px rgba(20,40,74,.6)}
+.fh-foto img{width:100%;height:100%;object-fit:cover;object-position:78% 30%}
+.fh-foto figcaption{position:absolute;right:12px;top:12px;background:rgba(255,255,255,.95);color:var(--lac);font-size:.82rem;font-weight:600;border-radius:8px;padding:6px 10px}
+.fh-sag .panel{position:relative;z-index:2;width:min(420px,76%)}
+.fh-ok{position:absolute;left:4px;top:8px;display:flex;align-items:flex-start;gap:6px;color:var(--yazi-2);font-size:.9rem}
+.fh-ok svg{width:58px;height:70px;margin-top:8px}
+.fh-ok path{fill:none;stroke:var(--altin);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* bölüm başlığı */
+.ana-f .bl{padding-block:88px}
+.ana-f .yan{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+
+/* ders akışı + video */
+.akis-b{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center}
+
+/* öğretmen kartı */
+.ogr{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:0;background:#fff;border:1px solid var(--cizgi);border-radius:18px;overflow:hidden;box-shadow:var(--golge)}
+.ogr-foto{position:relative;min-height:100%}
+.ogr-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;aspect-ratio:4/4.2}
+.ogr-ic{padding:40px 44px;display:grid;gap:18px;align-content:center}
+.ogr-ic h2{font-size:clamp(1.7rem,3vw,2.3rem);font-weight:800}
+.kimlik{display:grid;grid-template-columns:minmax(0,1fr);margin:0;border-top:1px solid var(--cizgi)}
+.kimlik div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--cizgi);align-items:baseline}
+.kimlik dt{color:var(--soluk);font-size:.9rem}
+.kimlik dd{margin:0;font-weight:500}
+.ogr-soz{font-family:var(--bas);font-weight:700;font-size:1.3rem;color:var(--lac);position:relative;padding-left:22px}
+.ogr-soz::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:4px;border-radius:2px;background:var(--altin)}
+.ogr-dug{display:flex;gap:12px;flex-wrap:wrap}
+
+/* tanışma */
+.tan-b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:56px;align-items:start}
+.tan-b h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800}
+.tan-b .alt-yazi{color:var(--yazi-2);margin:14px 0 26px;max-width:52ch}
+.not3{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:0;counter-reset:n}
+.not3 li{counter-increment:n;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--cizgi)}
+.not3 li:last-child{border-bottom:1px solid var(--cizgi)}
+.not3 li::before{content:counter(n);width:36px;height:36px;border-radius:10px;border:1.5px solid var(--lac);display:grid;place-items:center;font-family:var(--bas);font-weight:800;color:var(--lac)}
+.not3 b{display:block;font-family:var(--bas);font-size:1.08rem}
+.not3 span{color:var(--yazi-2);font-size:.95rem}
+.basla-et{font-weight:600;margin-bottom:10px;display:block}
+.veli-not{background:#fff;border:1px solid var(--cizgi);border-radius:18px;padding:26px;box-shadow:var(--golge);position:relative}
+.veli-not .vn-bas{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--cizgi)}
+.veli-not .vn-bas img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 25%}
+.veli-not .vn-bas b{display:block;font-family:var(--bas)}
+.veli-not .vn-bas small{color:var(--soluk);font-size:.84rem}
+.balon{background:#eef3ea;border-radius:4px 16px 16px 16px;padding:16px 18px;margin-top:16px;font-size:.95rem;color:#24332b}
+.balon p{margin:0 0 8px}
+.balon ul{margin:0;padding-left:1.1rem}
+.balon li{margin:3px 0}
+.vn-alt{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:14px;font-size:.84rem;color:var(--soluk);flex-wrap:wrap}
+
+/* okul yılı */
+.kamp3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.kk{text-decoration:none;color:inherit;transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s;background:#fff;border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.kk:hover{transform:translateY(-3px);box-shadow:var(--golge)}
+.kk img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.kk div{padding:18px 20px;display:grid;gap:6px;align-content:start}
+.kk small{color:var(--soluk);font-size:.86rem}
+.kk h3{font-size:1.2rem}
+.kk p{margin:0;color:var(--yazi-2);font-size:.95rem}
+.kk .sayac{font-family:var(--bas);font-weight:800;color:var(--lac)}
+
+/* kimler için */
+.uygun{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.uygun > div{background:#fff;border:1px solid var(--cizgi);border-radius:16px;padding:30px}
+.uygun h3{font-size:1.25rem;margin-bottom:14px}
+.uygun ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.uygun li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;color:var(--yazi-2)}
+.uygun .evet li::before{content:"";width:13px;height:7px;margin-top:7px;border-left:2.5px solid var(--adacayi);border-bottom:2.5px solid var(--adacayi);transform:rotate(-45deg)}
+.uygun .hayir li::before{content:"";width:12px;height:2.5px;margin-top:12px;background:var(--kehribar);border-radius:2px}
+.uygun .hayir{background:transparent;border-style:dashed}
+
+/* kaynak + sss */
+.son-b{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+
+/* son çağrı */
+.son-cagri{background:var(--lac);color:#fff;border-radius:22px;padding:56px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px}
+.son-cagri h2{font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:800;color:#fff}
+.son-cagri p{color:#c9d3e6;margin:12px 0 0}
+.son-cagri .dg{display:flex;gap:12px;flex-wrap:wrap}
+.son-cagri .btn-altin{background:#fff;color:var(--lac)}
+.son-cagri .btn-cizgi{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.son-cagri .btn-cizgi:hover{box-shadow:inset 0 0 0 1.5px #fff}
+
+@media (max-width:1180px){
+  .fh-sag .panel{width:min(400px,82%)}
+}
+@media (max-width:980px){
+  .fh-in,.akis-b,.tan-b,.son-b,.ogr{grid-template-columns:minmax(0,1fr)}
+  .fh-in{gap:34px}
+  .fh h1{max-width:16ch}
+  .fh-sag{padding-top:0}
+  .fh-foto{position:relative;width:100%;aspect-ratio:16/11}
+  .fh-sag .panel{width:auto;margin:-70px 14px 0}
+  .fh-ok{display:none}
+  .ogr-foto img{aspect-ratio:16/11}
+  .kamp3{grid-template-columns:minmax(0,1fr)}
+  .son-cagri{grid-template-columns:minmax(0,1fr);padding:38px 28px}
+}
+@media (max-width:640px){
+  .fh{padding-block:34px 48px}
+  .ana-f .bl{padding-block:64px}
+  .uygun{grid-template-columns:minmax(0,1fr)}
+  .ogr-ic{padding:28px 22px}
+  .kimlik div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .fh-sag .panel{margin:-48px 0 0}
+}
+</style>
+<main class="ana-f">
+<section class="fh">
+  <div class="w fh-in">
+    <div>
+      <h1 class="gir">İlkokul canlı derslerinde her şey <span class="cember">baştan belli.<svg viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><path d="M262 20 C 210 4, 70 2, 22 26 C -6 42, 8 74, 70 82 C 150 92, 268 84, 292 56 C 306 38, 284 18, 230 12"/></svg></span></h1>
+      <p class="fh-alt gir d2">Hakikat Öğretmen'le 1-5. sınıf Zoom dersleri. Sınıfınızı seçin; dersleri, gün ve saatleri, ücreti hemen görün. Önce ücretsiz tanışma dersi, sonra karar.</p>
+      <div class="fh-dug gir d3"><a class="btn btn-altin" href="tanisma-dersi.html">Tanışma dersine başvur</a><a class="btn btn-cizgi" href="#program">Haftalık programı gör</a></div>
+      <ul class="fh-guven gir d4"><li><b>Ücretsiz</b> tanışma dersi</li><li><b>Kayıttan</b> izlenen dersler</li><li><b>Taksitli</b> ödeme</li></ul>
+    </div>
+    <div class="fh-sag">
+      <figure class="fh-foto"><img src="../g/ogretmen-1.jpg" alt="Hakikat Öğretmen çalışma odasında, kamera karşısında" width="1170" height="1114"><figcaption>Hakikat Öğretmen · Meslekte 18. yıl</figcaption></figure>
+      <div class="fh-ok" aria-hidden="true"><span>Sınıfınızı seçin</span><svg viewBox="0 0 58 70"><path d="M6 6 C 30 4, 44 22, 40 60"/><path d="M31 52 L 40 62 L 48 51"/></svg></div>
+      {{F_PANEL}}
+    </div>
+  </div>
+</section>
+
+<section class="bl" id="sorular"><div class="w">
+  <div class="f-bas"><h2>Velilerin ilk sorduğu altı soru</h2><p>Kayıttan önce en çok sorulanların cevabı, tek bakışta. Fazlası sık sorulanlarda.</p></div>
+  {{F_SORU6}}
+  <p class="not-k lejant">{{TEY}} işaretli cevaplar Hakikat Öğretmen ile netleşip yazılacak.</p>
+</div></section>
+
+<section class="bl kareli" id="program"><div class="w">
+  <div class="f-bas"><h2>Haftalık program</h2><p>Her sınıfın sabit ders günleri var. Sınıfınızı seçin, bir derse dokunun; isterseniz ders saatlerini telefonunuzun takvimine ekleyin.</p></div>
+  {{F_HAFTA}}
+</div></section>
+
+<section class="bl"><div class="w akis-b">
+  <div>
+    <div class="f-bas"><h2>Bir ders nasıl geçer</h2><p>Konular yalnızca anlatılmaz; soru çözümü, tekrar, PDF ödev ve düzenli ölçme-değerlendirmeyle pekiştirilir.</p></div>
+    {{F_AKIS}}
+    <p style="margin-top:22px"><a class="sc-l" href="nasil-isler.html">Zoom'a ilk giriş ve hazırlık listesi →</a></p>
+  </div>
+  <div class="vid"><img src="../g/ogretmen-3.jpg" alt="Hakikat Öğretmen bir derste konu anlatıyor" width="1006" height="822" loading="lazy"><span><i></i>Bir dersten 60 saniye</span></div>
+</div></section>
+
+<section class="bl kareli"><div class="w">
+  <div class="ogr">
+    <div class="ogr-foto"><img src="../g/ogretmen-2.jpg" alt="Hakikat Öğretmen velilere sesleniyor" width="1170" height="1253" loading="lazy"></div>
+    <div class="ogr-ic">
+      <h2>Hakikat Öğretmen</h2>
+      <dl class="kimlik">
+        <div><dt>Deneyim</dt><dd>Meslekte 18. yıl</dd></div>
+        <div><dt>Sınıflar</dt><dd>1-5. sınıf, canlı Zoom dersleri</dd></div>
+        <div><dt>Ücretsiz içerik</dt><dd>Soru Atölyesi PDF'leri, Instagram'da 31,6 B takipçi</dd></div>
+        <div><dt>Eğitim ve belgeler</dt><dd>{{TEY}}</dd></div>
+      </dl>
+      <p class="ogr-soz">"İnanırsan başarırsın."</p>
+      <div class="ogr-dug"><a class="btn btn-altin" href="hakikat-ogretmen.html">Hakikat Öğretmen'i tanıyın</a><a class="btn btn-cizgi" href="tanisma-dersi.html">Tanışma dersi</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="bl" id="tanisma"><div class="w tan-b">
+  <div>
+    <h2>Önce tanışma dersi. Karar sizin.</h2>
+    <p class="alt-yazi">Çocuğunuz bir canlı derse katılır, siz yanında izlersiniz. Başvuru bir dakika sürer.</p>
+    <ol class="not3"><li><div><b>Sınıfı ve saati seçin</b><span>Seçenekler sınıfınızın gerçek ders saatlerinden gelir.</span></div></li><li><div><b>Onay WhatsApp'a gelsin</b><span>Ders günü ve Zoom bağlantısı mesajla gelir.</span></div></li><li><div><b>Derse katılın</b><span>Sonrasında ısrarla aramayız; karar sizin.</span></div></li></ol>
+    <span class="basla-et">Sınıfınızı seçerek başlayın</span>
+    {{F_BASLA}}
+  </div>
+  <div class="veli-not">
+    <div class="vn-bas"><img src="../g/ogretmen-2.jpg" alt="" width="1170" height="1253" loading="lazy"><div><b>Hakikat Öğretmen</b><small>Tanışma dersinden sonra · örnek veli notu</small></div></div>
+    <div class="balon"><p>Merhaba, bugünkü tanışma dersine katıldığınız için teşekkürler.</p><ul><li><b>Derste:</b> kesirlerde birlikte soru çözdük, derse istekle katıldı.</li><li><b>Güçlü yanı:</b> işlem adımlarını sesli anlatıyor.</li><li><b>Önerim:</b> haftada iki kısa tekrar.</li></ul></div>
+    <div class="vn-alt"><span>Örnek metindir; içerik Hakikat Öğretmen ile belirlenecek.</span>{{TEY}}</div>
+  </div>
+</div></section>
+
+<section class="bl kareli" id="kamplar"><div class="w">
+  <div class="f-bas"><h2>Okul yılı ve kamplar</h2><p>Yıllık program okul takvimiyle birlikte ilerler; tatillerde kısa, yoğun tekrar kampları var.</p></div>
+  {{F_SERIT}}
+  <div class="kamp3">
+    <a class="kk" href="kamplar.html"><img src="../g/kis-pencere.jpg" alt="Kar yağarken masasında ders çalışan çocuk" width="1200" height="900" loading="lazy"><div><small>25 Ocak - 5 Şubat 2027</small><h3>Yarıyıl kampı</h3><p>Birinci dönem tekrar edilir, ikinci döneme hazır başlanır.</p><p>Başlamasına <span class="sayac" data-gun>--</span> gün</p></div></a>
+    <a class="kk" href="kamplar.html"><img src="../g/defter-el.jpg" alt="Kareli deftere işlem yazan çocuk eli" width="1200" height="900" loading="lazy"><div><small>8 - 12 Mart 2027</small><h3>Ara tatil kampı</h3><p>Bir haftalık kısa ve yoğun tekrar.</p></div></a>
+    <a class="kk" href="kamplar.html"><img src="../g/kiz-gunisigi.jpg" alt="Gün ışığında dizüstü bilgisayarla ders izleyen kız" width="1200" height="900" loading="lazy"><div><small>Haziran - Temmuz 2027</small><h3>Yaz kampı</h3><p>Yeni yıla, bir üst sınıfa hazırlık.</p></div></a>
+  </div>
+</div></section>
+
+<section class="bl"><div class="w">
+  <div class="f-bas"><h2>Kimler için uygun?</h2><p>Karar vermeden önce dürüst bir eşleşme.</p></div>
+  <div class="uygun">
+    <div class="evet"><h3>Size uygun, eğer</h3><ul><li>Okulda işlenen konuların düzenli tekrar edilmesini istiyorsanız</li><li>Çocuğunuz akşamları ya da hafta sonu ekran başına geçebiliyorsa</li><li>Soru çözerek pekiştirmeyi ve PDF ödevle çalışmayı önemsiyorsanız</li><li>Ders kaçtığında kayıttan izleme imkânı sizin için önemliyse</li></ul></div>
+    <div class="hayir"><h3>Size uymayabilir, eğer</h3><ul><li>Yalnızca birebir özel ders arıyorsanız (dersler grup hâlinde)</li><li>Sabit ders saatleri hiçbir şekilde programınıza uymuyorsa</li><li>Yüz yüze ders şartsa (dersler yalnızca Zoom'da)</li></ul></div>
+  </div>
+</div></section>
+
+<section class="bl kareli"><div class="w son-b">
+  <div><div class="f-bas"><h2>Ücretsiz kaynaklar</h2><p>Instagram'daki Soru Atölyesi PDF'leri, sınıfa ve derse göre.</p></div>{{F_KAYNAK3}}<p style="margin-top:18px"><a class="sc-l" href="kaynaklar.html">Bütün kaynaklar →</a></p></div>
+  <div class="sss"><div class="f-bas" style="margin-bottom:10px"><h2>Sık sorulanlar</h2></div>{{F_SSS}}<p style="margin-top:18px"><a class="sc-l" href="sss.html">Bütün sorular →</a></p></div>
+</div></section>
+
+<section class="bl"><div class="w">
+  <div class="son-cagri"><div><h2>Önce tanışalım.</h2><p>Ücretsiz tanışma dersine başvurun ya da sorunuzu WhatsApp'tan yazın.</p></div><div class="dg"><a class="btn btn-altin" href="tanisma-dersi.html">Tanışma dersine başvur</a><a class="btn btn-cizgi" href="#">WhatsApp'tan sor</a></div></div>
+</div></section>
+</main>
