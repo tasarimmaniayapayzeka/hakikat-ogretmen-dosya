@@ -1,0 +1,99 @@
+/* hakikatleogren.com tasarım yönleri: ortak parçalar.
+   Marka planından (Aralık 2026): lacivert + altın ana renk; seri renkleri kehribar, gök mavisi, adaçayı;
+   başlık Plus Jakarta Sans, metin Lexend; kıvrık yazı yok. */
+:root{
+  --lac:#14284a; --lac-2:#1f3a68; --altin:#b8913f; --altin-a:#d9b46a;
+  --kehribar:#b0721f; --gok:#3d6fb3; --gok-a:#e3ecf7; --adacayi:#3f7a5c; --adacayi-a:#e4efe8;
+  --s1:#1f3a68; --s2:#b0721f; --s3:#3d6fb3; --s4:#3f7a5c; --s5:#b8913f;
+  --yazi:#14284a; --yazi-2:#46536b; --soluk:#6f7a8e; --cizgi:#dfe3ea;
+  --bas:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif; --gov:"Lexend","Segoe UI",system-ui,sans-serif;
+  --r:18px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--gov);color:var(--yazi);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--bas);line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.015em}
+p{margin:0 0 .9rem}
+.w{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:3px solid var(--altin);outline-offset:3px;border-radius:6px}
+
+/* örnek şeridi */
+.ornek-serit{background:#0b1730;color:#c9d3e6;font-size:.78rem;text-align:center;padding:6px 12px}
+.ornek-serit a{color:#e8c47a}
+
+/* logo: Öneri 4 "hakikat'le öğren" (seçim bekliyor) */
+.logo{display:inline-flex;flex-direction:column;text-decoration:none;font-family:var(--bas);font-weight:800;line-height:.95;color:var(--lac);letter-spacing:-.02em}
+.logo b{font-size:1.32rem;font-weight:800}
+.logo i{font-style:normal;color:var(--altin)}
+.logo .kalem{display:block;height:5px;margin-top:5px;width:84%;background:var(--altin);border-radius:3px 0 0 3px;position:relative}
+.logo .kalem::after{content:"";position:absolute;right:-9px;top:-2px;border:4.5px solid transparent;border-left:9px solid var(--altin)}
+.logo.acik{color:#fff}
+
+/* düğmeler */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 1rem var(--bas);border:0;border-radius:999px;padding:15px 26px;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-altin{background:var(--altin);color:#1c1405;box-shadow:0 10px 24px -12px rgba(184,145,63,.9)}
+.btn-lac{background:var(--lac);color:#fff}
+.btn-cizgi{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+
+/* üst menü */
+.ust{position:sticky;top:0;z-index:30}
+.ust .w{display:flex;align-items:center;gap:26px;height:76px}
+.ust nav{display:flex;gap:22px;font-size:.95rem;font-weight:500}
+.ust nav a{text-decoration:none;opacity:.9}
+.ust nav a:hover{opacity:1;text-decoration:underline;text-decoration-color:var(--altin);text-underline-offset:6px}
+.ust .sp{flex:1}
+.menu-dug{display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid currentColor;background:transparent;color:inherit}
+
+/* sınıf rengi */
+.s1{--c:var(--s1)}.s2{--c:var(--s2)}.s3{--c:var(--s3)}.s4{--c:var(--s4)}.s5{--c:var(--s5)}
+
+/* SSS */
+.sss details{border-top:1px solid var(--cizgi);padding:18px 0}
+.sss details:last-child{border-bottom:1px solid var(--cizgi)}
+.sss summary{font-family:var(--bas);font-weight:700;font-size:1.08rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.sss summary::-webkit-details-marker{display:none}
+.sss summary::after{content:"+";color:var(--altin);font-size:1.5rem;line-height:1}
+.sss details[open] summary::after{content:"–"}
+.sss details p{margin:10px 0 0;color:var(--yazi-2);max-width:62ch}
+
+/* WhatsApp ve telefonda alt düğme */
+.wa-yuzen{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:40;width:58px;height:58px;border-radius:50%;background:#1f9d55;display:grid;place-items:center;box-shadow:0 12px 26px -10px rgba(0,0,0,.5);text-decoration:none}
+.wa-yuzen svg{width:30px;height:30px;fill:#fff}
+.alt-cta,.wa-k{display:none}
+
+/* alt bilgi */
+.alt{padding-block:56px 40px;font-size:.95rem}
+.alt .w{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.alt h4{font-size:.95rem;margin-bottom:12px}
+.alt ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.alt a{text-decoration:none;opacity:.85}
+.alt a:hover{opacity:1}
+.alt .not{grid-column:1 / -1;border-top:1px solid currentColor;opacity:.6;padding-top:18px;font-size:.82rem}
+
+@media (prefers-reduced-motion: no-preference){
+  .gir{animation:gir .9s cubic-bezier(.16,1,.3,1) both}
+  .gir.d2{animation-delay:.1s}.gir.d3{animation-delay:.2s}.gir.d4{animation-delay:.3s}
+}
+@keyframes gir{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+@media (max-width:980px){
+  .ust nav{display:none}
+  .menu-dug{display:grid;place-items:center}
+  .ust .btn{display:none}
+  .alt .w{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .ust .w{height:64px}
+  .alt-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:35;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--cizgi)}
+  .alt-cta{display:flex;gap:10px;align-items:center}
+  .alt-cta .btn{flex:1}
+  .wa-k{flex:none;width:52px;height:52px;border-radius:50%;background:#1f9d55;display:grid;place-items:center}
+  .wa-yuzen{display:none}
+  .alt{padding-bottom:110px}
+  .alt .w{grid-template-columns:1fr}
+}
